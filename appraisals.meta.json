@@ -1,0 +1,19 @@
+{
+ "publishedAt": "2026-12-23T14:06:09.411Z",
+ "runId": 6,
+ "trainedAt": "2026-12-23T14:05:41.208Z",
+ "floorDay": "2026-12-23",
+ "floorEth": 0.027647875,
+ "nftxBidEth": 0.0328712368908753,
+ "nftxUsedEth": 0.027647875,
+ "capEth": "1.0",
+ "payoutBps": 8500,
+ "policy": {
+  "zBase": 0.674,
+  "zSlope": 2,
+  "sdRef": 0.25,
+  "payoutBps": 8500,
+  "nftxFloor": true,
+  "maxFloorMultiple": 25
+ }
+}
